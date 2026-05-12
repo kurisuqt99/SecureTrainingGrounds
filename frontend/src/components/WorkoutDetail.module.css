@@ -1,0 +1,26 @@
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.addThreatBtn {
+  padding: 0.4rem 0.9rem;
+  border-radius: 6px;
+  border: none;
+  background: #7c3aed;
+  color: white;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.addMitigationBtn {
+  padding: 0.4rem 0.9rem;
+  border-radius: 6px;
+  border: none;
+  background: #065f46;
+  color: #a7f3d0;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
