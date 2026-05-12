@@ -1,8 +1,136 @@
+.container {
+  min-height: 100vh;
+  background: #0f172a;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 2rem;
+  background: #1e293b;
+  border-bottom: 1px solid #334155;
+}
+
+.backBtn {
+  padding: 0.4rem 1rem;
+  border-radius: 6px;
+  border: 1px solid #475569;
+  background: transparent;
+  color: #94a3b8;
+  cursor: pointer;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+.title {
+  font-size: 1.3rem;
+  color: #f1f5f9;
+}
+
+.content {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+.workoutCard {
+  background: #1e293b;
+  border: 1px solid #3b82f6;
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.workoutTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.workoutName {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #f1f5f9;
+}
+
+.badge {
+  background: #1d4ed8;
+  color: #bfdbfe;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+}
+
+.date {
+  color: #94a3b8;
+  font-size: 0.85rem;
+  margin-top: 0.25rem;
+}
+
+.section {
+  margin-bottom: 2.5rem;
+}
+
 .sectionHeader {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #1e293b;
+}
+
+.sectionTitle {
+  font-size: 1.1rem;
+  color: #f1f5f9;
+  margin: 0;
+}
+
+.card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 0.9rem 1.1rem;
   margin-bottom: 0.75rem;
+}
+
+.strideBadge {
+  display: inline-block;
+  background: #7c3aed;
+  color: #ede9fe;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.controlBadge {
+  display: inline-block;
+  background: #065f46;
+  color: #a7f3d0;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.description {
+  color: #cbd5e1;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.muted {
+  color: #64748b;
+  font-size: 0.9rem;
+  padding: 0.5rem 0;
+}
+
+.error {
+  color: #f87171;
+  font-size: 0.9rem;
 }
 
 .addThreatBtn {
@@ -13,6 +141,7 @@
   color: white;
   cursor: pointer;
   font-size: 0.85rem;
+  white-space: nowrap;
 }
 
 .addMitigationBtn {
@@ -23,4 +152,5 @@
   color: #a7f3d0;
   cursor: pointer;
   font-size: 0.85rem;
+  white-space: nowrap;
 }
