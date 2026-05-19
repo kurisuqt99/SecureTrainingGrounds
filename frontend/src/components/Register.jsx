@@ -51,6 +51,12 @@ function Register({ onRegister, onBack }) {
     }
   }
 
+  function handleKeyDown(e) {
+    if (e.key === 'Enter') {
+      handleSubmit()
+    }
+  }
+
   return (
     <div className={styles.container}>
       <div className={styles.card}>
@@ -65,6 +71,7 @@ function Register({ onRegister, onBack }) {
           placeholder="Username"
           value={username}
           onChange={e => setUsername(e.target.value)}
+          onKeyDown={handleKeyDown}
         />
         <input
           className={styles.input}
@@ -72,6 +79,7 @@ function Register({ onRegister, onBack }) {
           placeholder="Password"
           value={password}
           onChange={e => setPassword(e.target.value)}
+          onKeyDown={handleKeyDown}
         />
         <input
           className={styles.input}
@@ -79,6 +87,7 @@ function Register({ onRegister, onBack }) {
           placeholder="Confirm Password"
           value={confirm}
           onChange={e => setConfirm(e.target.value)}
+          onKeyDown={handleKeyDown}
         />
 
         <button
